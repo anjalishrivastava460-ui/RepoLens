@@ -136,3 +136,8 @@ B.Tech — Computer Science (Artificial Intelligence and Machine Learning)
 ---
 
 *RepoLens — Turning code repositories into actionable intelligence.*
+## Dashboard Preview
+
+### Repository Overview
+
+![RepoLens Dashboard](screenshots/dashboard-overview.png)
