@@ -57,7 +57,7 @@ RepoLens/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/RepoLens.git
+git clone https://github.com/anjalishrivastava460-ui/RepoLens.git
 cd RepoLens
 ```
 
