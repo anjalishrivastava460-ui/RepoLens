@@ -141,3 +141,19 @@ B.Tech — Computer Science (Artificial Intelligence and Machine Learning)
 ### Repository Overview
 
 ![RepoLens Dashboard](screenshots/dashboard-overview.png)
+
+### Visual Analytics
+
+![Visual Analytics](screenshots/analytics.png)
+
+### Code Quality and Anomaly Detection
+
+![Code Quality](screenshots/code-quality.png)
+
+### Code Review
+
+![Code Review](screenshots/code-review.png)
+
+### AI-Powered Insights
+
+![AI Insights](screenshots/ai-insights.png)
